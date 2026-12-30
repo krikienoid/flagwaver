@@ -46,6 +46,6 @@ All art assets included in this project are distributed under their respective l
 
 - [Material Design icons](https://google.github.io/material-design-icons/) - Apache License 2.0
 - [Montserrat](https://fonts.google.com/specimen/Montserrat) - SIL Open Font License 1.1
-- [Sky over Washington Monument.jpg](https://commons.wikimedia.org/wiki/File:Sky_over_Washington_Monument.JPG) - This work has been released into the public domain by its author, Andypham3000 at English Wikipedia. This applies worldwide.
-- [Blue Clouds Sky](https://pixabay.com/photos/blue-clouds-sky-background-white-69383/) - Pixabay License. Free for commercial use. No attribution required.
-- [Moon Sky Clouds](https://pixabay.com/photos/moon-sky-clouds-nature-outdoor-1833172/) - Pixabay License. Free for commercial use. No attribution required.
+- [Blue Sky (Dublin) in 2025.03](https://commons.wikimedia.org/wiki/File:Blue_Sky_(Dublin)_in_2025.03.jpg) - CC0
+- [Blue Sky (5).jpg](https://commons.wikimedia.org/wiki/File:Blue_Sky_(5).jpg) - CC0
+- [Moon over jetty on Köllerod beach 2.jpg](https://commons.wikimedia.org/wiki/File:Moon_over_jetty_on_Koller%C3%B6d_beach_2.jpg) - CC0
